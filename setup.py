@@ -17,7 +17,7 @@ setup(
         'easy-thumbnails==1.5',
         'django-typogrify',
         'BeautifulSoup',
-        'django-cms == 2.3.5',
+        'django-cms == 5.0.9',
         'django-filer',
         'semanticeditor',
         'pillow',
